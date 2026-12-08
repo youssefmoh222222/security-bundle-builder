@@ -1,0 +1,94 @@
+@import '@fontsource-variable/outfit';
+
+:root {
+  --font-sans: 'Outfit Variable', 'Gilroy', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-brand: #4e2fd2;
+  --color-brand-hover: #4126b8;
+  --color-brand-soft: #846ee0;
+  --color-surface: #edf4ff;
+  --color-card: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #575757;
+  --color-text-subtle: #a6aeb9;
+  --color-strike: #6f7882;
+  --color-sale: #d8392b;
+  --color-success: #0aa288;
+  --color-link: #0000ee;
+  --color-divider: #b9bfc7;
+  --color-divider-strong: #a0a4ab;
+  --color-chip-border: #d9d9d9;
+  --color-chip-active-border: #9ddbd0;
+  --color-chip-active-bg: #f6fefc;
+  --color-stepper: #eef1f5;
+  --color-stepper-locked: #e6e8eb;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  --shadow-focus: 0 0 0 3px rgb(78 47 210 / 0.25);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "nextLabel": "Next: Choose your plan"
+    },
+    {
+      "id": "plan",
+      "title": "Choose your plan",
+      "icon": "shield",
+      "nextLabel": "Next: Choose your sensors"
+    },
+    {
+      "id": "sensors",
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "nextLabel": "Next: Add extra protection"
+    },
+    {
+      "id": "protection",
+      "title": "Add extra protection",
+      "icon": "grid",
+      "nextLabel": "Review your system"
+    }
+  ],
+  "reviewGroups": [
+    { "id": "cameras", "label": "Cameras" },
+    { "id": "sensors", "label": "Sensors" },
+    { "id": "accessories", "label": "Accessories" },
+    { "id": "plan", "label": "Plan" }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "stepId": "cameras",
+      "group": "cameras",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/cam-v4.png",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/cam-v4-white.png" },
+        { "id": "grey", "label": "Grey", "image": "/images/cam-v4-grey.png" },
+        { "id": "black", "label": "Black", "image": "/images/cam-v4-black.png" }
+      ]
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "stepId": "cameras",
+      "group": "cameras",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/cam-pan-v3.png",
+      "price": 34.98,
+      "compareAtPrice": 39.98,
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/cam-pan-v3-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/cam-pan-v3-black.png" }
+      ]
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "stepId": "cameras",
+      "group": "cameras",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/floodlight-v2.png",
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/floodlight-v2-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/floodlight-v2-black.png" }
+      ]
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "stepId": "cameras",
+      "group": "cameras",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/duo-doorbell.png",
+      "price": 69.98
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "stepId": "cameras",
+      "group": "cameras",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/battery-cam-pro.png",
+      "price": 89.98,
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/battery-cam-pro-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/battery-cam-pro-black.png" }
+      ]
+    },
+    {
+      "id": "cam-unlimited",
+      "stepId": "plan",
+      "group": "plan",
+      "name": "Cam Unlimited",
+      "nameAccent": "Unlimited",
+      "description": "Unlimited cloud recording, smart alerts and more for every camera in your home.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/cam-unlimited.png",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "billing": "monthly",
+      "maxQuantity": 1
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "stepId": "sensors",
+      "group": "sensors",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Know when there's movement in any room.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/sense-motion.png",
+      "price": 29.99
+    },
+    {
+      "id": "wyze-sense-hub",
+      "stepId": "sensors",
+      "group": "sensors",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Connects your sensors. Included free with any sensor.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/sense-hub.png",
+      "price": 0,
+      "compareAtPrice": 29.92,
+      "includedWith": "sensors"
+    },
+    {
+      "id": "wyze-microsd-256gb",
+      "stepId": "protection",
+      "group": "accessories",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local backup for continuous recording, even when the Wi-Fi drops.",
+      "learnMoreUrl": "https://www.wyze.com",
+      "image": "/images/microsd-256.png",
+      "price": 20.98
+    }
+  ],
+  "shipping": {
+    "label": "Fast Shipping",
+    "icon": "/images/fast-shipping.png",
+    "price": 0,
+    "compareAtPrice": 5.99
+  },
+  "guarantee": {
+    "title": "30-day hassle-free returns",
+    "body": "If you're not totally in love with the product, we will refund you 100%.",
+    "image": "/images/guarantee-badge.png"
+  },
+  "financing": {
+    "termMonths": 10
+  },
+  "initialSelection": [
+    { "productId": "wyze-cam-v4", "variantId": "white", "quantity": 1 },
+    { "productId": "wyze-cam-pan-v3", "variantId": "white", "quantity": 2 },
+    { "productId": "wyze-sense-motion-sensor", "quantity": 2 },
+    { "productId": "wyze-microsd-256gb", "quantity": 2 },
+    { "productId": "cam-unlimited", "quantity": 1 }
+  ]
+}

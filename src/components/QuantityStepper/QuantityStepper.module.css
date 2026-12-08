@@ -1,0 +1,83 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  color: #3d3d3d;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.value {
+  min-width: 1ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Product cards */
+.card .button {
+  width: 20px;
+  height: 20px;
+  background: var(--color-stepper);
+}
+
+.card .button:not(:disabled):hover {
+  background: #dfe4eb;
+}
+
+.card .button:disabled {
+  background: #fff;
+  border: 1.5px solid #e2e5ea;
+  color: #c2c6cc;
+}
+
+.card .value {
+  min-width: 18px;
+  font-size: 17px;
+}
+
+/* Review panel */
+.review {
+  gap: 10px;
+}
+
+.review .button {
+  width: 24px;
+  height: 24px;
+  background: #fff;
+}
+
+.review .button:not(:disabled):hover {
+  background: #e3e8f3;
+}
+
+.review .button:disabled {
+  color: #c2c6cc;
+}
+
+.review .value {
+  min-width: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.locked .button,
+.locked .button:disabled {
+  background: var(--color-stepper-locked);
+  border-color: #c3c7cd;
+  color: #8a8f96;
+}

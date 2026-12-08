@@ -1,0 +1,63 @@
+.page {
+  max-width: 1252px;
+  margin: 0 auto;
+  padding: 50px 28px 64px;
+}
+
+/* The desktop design has no visible page title; keep it for screen readers. */
+.heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 768px) minmax(340px, 399px);
+  justify-content: center;
+  align-items: start;
+  gap: 29px;
+}
+
+.review {
+  position: sticky;
+  top: 24px;
+}
+
+@media (max-width: 1099px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .review {
+    position: static;
+  }
+}
+
+@media (max-width: 639px) {
+  .page {
+    padding: 12px 16px 40px;
+  }
+
+  .heading {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+    margin-bottom: 6px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .layout {
+    gap: 0;
+  }
+}
